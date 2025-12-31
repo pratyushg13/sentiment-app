@@ -88,7 +88,7 @@ ________________________________________
 ________________________________________
 🧑‍💻 Author
 Pratyush Gupta
-(Add LinkedIn / GitHub if you want)
+(https://www.linkedin.com/in/pratyushg13/))
 ________________________________________
 ⭐ Support
 If you like this project, give it a star ⭐
