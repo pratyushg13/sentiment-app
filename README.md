@@ -4,7 +4,7 @@ Users can upload CSV files, analyze sentiments, visualize results, search & filt
 ________________________________________
 🚀 Live Demo
 👉 [Deployed on Streamlit Cloud]
-(Add your Streamlit app URL here after deployment)
+https://sentiment-analysis-app-01.streamlit.app/
 ________________________________________
 ✨ Features
 •	📂 CSV Upload Support
